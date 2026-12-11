@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Pravallika739/Daily-leetcode/tree/master/0191-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/Pravallika739/Daily-leetcode/tree/master/1386-cinema-seat-allocation) |
 ## Queue
 |  |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Pravallika739/Daily-leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Pravallika739/Daily-leetcode/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Pravallika739/Daily-leetcode/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/Pravallika739/Daily-leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
