@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Pravallika739/Daily-leetcode/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/Pravallika739/Daily-leetcode/tree/master/0231-power-of-two) |
 | [3360-stone-removal-game](https://github.com/Pravallika739/Daily-leetcode/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Pravallika739/Daily-leetcode/tree/master/0231-power-of-two) |
 | [0394-decode-string](https://github.com/Pravallika739/Daily-leetcode/tree/master/0394-decode-string) |
 ## Dynamic Programming
 |  |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Pravallika739/Daily-leetcode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Pravallika739/Daily-leetcode/tree/master/0231-power-of-two) |
 | [1386-cinema-seat-allocation](https://github.com/Pravallika739/Daily-leetcode/tree/master/1386-cinema-seat-allocation) |
 ## Queue
 |  |
