@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Pravallika739/Daily-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Pravallika739/Daily-leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/Pravallika739/Daily-leetcode/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/Pravallika739/Daily-leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pravallika739/Daily-leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Pravallika739/Daily-leetcode/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Pravallika739/Daily-leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Pravallika739/Daily-leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Pravallika739/Daily-leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Pravallika739/Daily-leetcode/tree/master/0231-power-of-two) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Pravallika739/Daily-leetcode/tree/master/0693-binary-number-with-alternating-bits) |
