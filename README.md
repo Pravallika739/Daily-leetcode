@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Pravallika739/Daily-leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pravallika739/Daily-leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1695-maximum-erasure-value](https://github.com/Pravallika739/Daily-leetcode/tree/master/1695-maximum-erasure-value) |
+| [1720-decode-xored-array](https://github.com/Pravallika739/Daily-leetcode/tree/master/1720-decode-xored-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Pravallika739/Daily-leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/Pravallika739/Daily-leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Pravallika739/Daily-leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Pravallika739/Daily-leetcode/tree/master/0231-power-of-two) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Pravallika739/Daily-leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [1386-cinema-seat-allocation](https://github.com/Pravallika739/Daily-leetcode/tree/master/1386-cinema-seat-allocation) |
+| [1720-decode-xored-array](https://github.com/Pravallika739/Daily-leetcode/tree/master/1720-decode-xored-array) |
 ## Queue
 |  |
 | ------- |
